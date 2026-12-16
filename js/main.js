@@ -1,4 +1,4 @@
-import { getSite, getDoors, getProjects, getStory } from "./data.js?v=14";
+import { getSite, getDoors, getProjects, getStory } from "./data.js?v=15";
 
 const $ = (s, r = document) => r.querySelector(s);
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
